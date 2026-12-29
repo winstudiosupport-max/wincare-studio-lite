@@ -28,13 +28,15 @@ One-time license (**$9 Early Bird** / **99.000₫** — offline forever) unlocks
 - Disk Space Analyzer (read-only top folders & ≥100 MB files)
 - 1-Click Weekly Maintenance · Bulk Winget Updater · Background RAM Cleaner · Old Installers (>30d) · Export `.txt` Health Report
 
-*Gumroad Pro & Complete 2-App Suite links coming shortly — support: `winstudio.support@gmail.com`.*
+- **[Get WinCare Studio Pro ($9 Early Bird)](https://winstudio4.gumroad.com/l/wincare-studio-pro)**
+- **[Get Complete 2-App Suite — WinCare Pro + WinMode Pro ($19 Early Bird)](https://winstudio4.gumroad.com/l/windows-studio-suite)**
+- Support: `winstudio.support@gmail.com`
 
 ## Requirements & Integrity
 - Windows 10 / 11 with built-in Windows PowerShell 5.1.
 - Verify downloads with `SHA256SUMS.txt`:
 ```text
-f57b68bf8b4bcbac4e15431552f4e19a7aad657e54c740da3ea68c9e51158909  WinCareStudio-Lite-v1.0.zip
+180dddcd5f1c170bb75c8257eddbf55c8a9c51974b70cf52258395cc7df3dfc7  WinCareStudio-Lite-v1.0.zip
 ```
 
 ## Contributing a Language
