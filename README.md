@@ -5,7 +5,7 @@ Zero unsigned `.exe` · Zero telemetry · Zero ads · Recycle Bin–only safety 
 
 **Official Website & Demo:** https://winstudio-hub.pages.dev
 
-![WinCare Studio Screenshot](wincare-lite.png)
+![WinCare Studio Demo](wincare-demo.gif)
 
 ## Why WinCare Studio?
 - **100% Source-Visible:** Read every `.cs` file in `Program.cs` and `src/` before running — compiles in memory via Windows PowerShell 5.1 (`Add-Type`).
